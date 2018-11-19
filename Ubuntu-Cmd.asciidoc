@@ -1,0 +1,2 @@
+- Kill process: kill $(lsof -t -i:0000)
+- Kill violently: kill -9 $(lsof -t -i:0000)
