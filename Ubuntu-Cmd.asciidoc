@@ -1,2 +1,4 @@
 - Kill process: kill $(lsof -t -i:0000)
 - Kill violently: kill -9 $(lsof -t -i:0000)
+- To see processes: lsof -t -i:0000
+- Nohup: nohup python manange.py &
