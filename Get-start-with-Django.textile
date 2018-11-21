@@ -5,11 +5,13 @@
 - $ cat .python-version
 
 Start Django:
-pip install django
+- $pip install django
+
 Start app:
-python manage.py startapp polls
-create model
-add app to app install in settings
-register model to admin of polls
-migrate
-create supper
+- $python manage.py startapp polls
+- create model
+- add app to app install in settings
+- register model to admin of polls
+- $python manage.py makemigrations
+- $python manage.py migration
+- $python manage.py create supperuser
