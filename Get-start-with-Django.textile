@@ -4,3 +4,12 @@
 - $ pyenv local (env-name)
 - $ cat .python-version
 
+Start Django:
+pip install django
+Start app:
+python manage.py startapp polls
+create model
+add app to app install in settings
+register model to admin of polls
+migrate
+create supper
