@@ -15,3 +15,7 @@ Start app:
 - $python manage.py makemigrations
 - $python manage.py migration
 - $python manage.py create supperuser
+
+Create new view in app:
+-Create view in views
+-Add urls
