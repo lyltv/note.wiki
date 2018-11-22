@@ -4,10 +4,12 @@
 - $ pyenv local (env-name)
 - $ cat .python-version
 
-## Start Django:
+### Start Django
+
 - $pip install django
 
-##Start app:
+## Start app
+
 - $python manage.py startapp polls
 - create model
 - add app to app install in settings
@@ -16,11 +18,13 @@
 - $python manage.py migration
 - $python manage.py create supperuser
 
-##Create new view in app:
+## Create new view in app:
+
 -Create view in views
 -Add urls
 
-##Three ways to validate model:
+## Three ways to validate model:
+
 -clean_attribute() from forms
 -clean_attribute() from models
 -validate(), validator inside models -> need to makemigrations
