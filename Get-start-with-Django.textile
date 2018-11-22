@@ -19,3 +19,9 @@ Start app:
 Create new view in app:
 -Create view in views
 -Add urls
+
+Three ways to validate model:
+-clean_attribute() from forms
+-clean_attribute() from models
+-validate(), validator inside models -> need to makemigrations
+ 
