@@ -4,7 +4,7 @@
 - $ pyenv local (env-name)
 - $ cat .python-version
 
-### Start Django
+# Start Django
 
 - $pip install django
 
