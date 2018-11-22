@@ -22,6 +22,7 @@
 
 ##Three ways to validate model:
 -clean_attribute() from forms
--clean_attribute() from models
+-clean_attribute() from model
 -validate(), validator inside models -> need to makemigrations
+use validates.py to import
  
