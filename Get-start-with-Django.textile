@@ -13,7 +13,7 @@
 - add app to app install in settings
 - register model to admin of polls
 - $python manage.py makemigrations
-- $python manage.py migration
+- $python manage.py migrate
 - $python manage.py create supperuser
 
 ##Create new view in app:
