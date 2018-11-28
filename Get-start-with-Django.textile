@@ -14,7 +14,7 @@
 - register model to admin of polls
 - $python manage.py makemigrations
 - $python manage.py migrate
-- $python manage.py createsupperuser
+- $python manage.py createsuperuser
 
 ##Create new view in app:
 -Create view in views
