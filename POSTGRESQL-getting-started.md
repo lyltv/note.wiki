@@ -1,7 +1,10 @@
 ## Install Postgresql Fedora/CentOS: ## 
-
 https://wiki.postgresql.org/wiki/YUM_Installation
-
+## Start ##
+```
+$ sudo su postgres
+$ psql
+```
 ## Role/User:## 
 
 ```
