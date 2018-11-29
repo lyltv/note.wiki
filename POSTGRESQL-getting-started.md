@@ -1,8 +1,8 @@
-```Install Postgresql Fedora/CentOS: ```
+##Install Postgresql Fedora/CentOS: ##
 
 https://wiki.postgresql.org/wiki/YUM_Installation
 
-```Role/User:```
+##Role/User:##
 
 ```
 CREATE ROLE name;
@@ -37,7 +37,7 @@ Connect to database:
 >psql -h 127.0.0.1 -U cuongnc -W
 >psql databasename -h 127.0.0.1 -U cuongnc -W
 ```
-```List Table/Database: ```
+##List Table/Database: ##
 
 ```
 \list lists all databases
@@ -144,13 +144,13 @@ Show connection:
 SELECT count(*) FROM pg_stat_activity where usename = 'cuongnc';
 ```
 
-```Setup pgpool II - Ubuntu: Connection Pooling```
+##Setup pgpool II - Ubuntu: Connection Pooling##
 
 Chọn giữa pgbouncer và pgpool:  http://dbasys.blogspot.com/2014/01/scaling-postgresql-with-pgpool-and.html
 
 Pgpool: [[Postgresql:pgpool]]
 
-``` Cài pgbouncer: ``` 
+## Cài pgbouncer: ## 
 
 http://manpages.ubuntu.com/manpages/zesty/man1/pgbouncer.1.html
 
@@ -164,7 +164,7 @@ The main reason you'd want session pooling instead of transaction pooling is if 
 
 https://stackoverflow.com/questions/12189162/what-are-advantages-of-using-transaction-pooling-with-pgbouncer
 
-```Kill sessions using by a database```
+##Kill sessions using by a database##
 
 ```
 SELECT pg_terminate_backend(pg_stat_activity.pid)
@@ -173,7 +173,7 @@ WHERE pg_stat_activity.datname = 'TARGET_DB';
 ```
 
 
-```Describe table```
+##Describe table##
 ```
 ydct_bak=# \d bcduanptduoclieuchitiet describe table;
 ```
@@ -198,7 +198,7 @@ id = Column(UUIDtype, server_default=text("uuid_generate_v4()"), primary_key=Tru
 ```
 
 
-``` unique index trong JSONB type ```
+## unique index trong JSONB type ##
 
 ```
 First and foremost: I agree with both the comments of @a_horse_with_no_name and @dezso: you should normalize your data. JSON is not for that.
