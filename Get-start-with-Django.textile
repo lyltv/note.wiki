@@ -1,4 +1,4 @@
-### 1. Getting started with python : 
+###1. Getting started with python : 
 https://vitux.com/install-python3-on-ubuntu-and-set-up-a-virtual-programming-environment/
 - get pyenv : https://github.com/pyenv/pyenv
 - install python by version: pyenv install 2.7.8/3.6.6
@@ -6,10 +6,10 @@ https://vitux.com/install-python3-on-ubuntu-and-set-up-a-virtual-programming-env
 - $ pyenv local (env-name)
 - $ cat .python-version
 
-## 2. Start Django
+##2. Start Django
 - $pip install django
 
-## 3. Start app
+##3. Start app
 - $python manage.py startapp polls
 - create model
 - add app to app install in settings
@@ -18,11 +18,11 @@ https://vitux.com/install-python3-on-ubuntu-and-set-up-a-virtual-programming-env
 - $python manage.py migrate
 - $python manage.py createsuperuser
 
-## 4. Create new view in app:
+##4. Create new view in app:
 -Create view in views
 -Add urls
 
-## 5. Three ways to validate model:
+##5. Three ways to validate model:
 -clean_attribute() from forms
 -clean_attribute() from model
 -validate(), validator inside models -> need to makemigrations
