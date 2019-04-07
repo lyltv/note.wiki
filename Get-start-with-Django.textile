@@ -6,10 +6,10 @@ https://vitux.com/install-python3-on-ubuntu-and-set-up-a-virtual-programming-env
 - $ pyenv local (env-name)
 - $ cat .python-version
 
-##Start Django
+## Start Django
 - $pip install django
 
-##Start app
+## Start app
 - $python manage.py startapp polls
 - create model
 - add app to app install in settings
@@ -18,11 +18,11 @@ https://vitux.com/install-python3-on-ubuntu-and-set-up-a-virtual-programming-env
 - $python manage.py migrate
 - $python manage.py createsuperuser
 
-##Create new view in app:
+## Create new view in app:
 -Create view in views
 -Add urls
 
-##Three ways to validate model:
+## Three ways to validate model:
 -clean_attribute() from forms
 -clean_attribute() from model
 -validate(), validator inside models -> need to makemigrations
