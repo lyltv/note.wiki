@@ -1,7 +1,10 @@
 ## Install Postgresql Fedora/CentOS: ## 
 sudo systemctl stop postgresql
+
 sudo systemctl start postgresql
+
 sudo systemctl status postgresql
+
 https://wiki.postgresql.org/wiki/YUM_Installation
 ## Start ##
 ```
