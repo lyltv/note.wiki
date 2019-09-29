@@ -8,6 +8,8 @@ sudo systemctl status postgresql
 https://wiki.postgresql.org/wiki/YUM_Installation
 ## Start ##
 ```
+Access to a specific db: psql radmat -h 127.0.0.1 -U admin -W
+import sql file: \i filename
 $ sudo su postgres
 $ psql
 ```
